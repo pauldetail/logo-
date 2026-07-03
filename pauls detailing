@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paul's Detailing Logo</title>
+    <style>
+      :root {
+        --background: #030302;
+        --gold: #ffd338;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+
+      body {
+        display: grid;
+        place-items: center;
+        background: var(--background);
+      }
+
+      .logo {
+        width: min(92vw, 909px);
+        aspect-ratio: 909 / 746;
+        display: grid;
+        place-items: center;
+        background: var(--background);
+      }
+
+      svg {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="logo" aria-label="Paul's Detailing logo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 909 746" role="img" aria-labelledby="title desc">
+        <title id="title">Paul's Detailing logo</title>
+        <desc id="desc">A gold Paul's Detailing wordmark on a black background with a gold divider line.</desc>
+        <rect width="909" height="746" fill="var(--background)"/>
+        <g fill="var(--gold)" transform="translate(0 4)">
+          <text
+            x="
